@@ -114,3 +114,9 @@ ul.timeline li {
 	font-size: 0.82rem;
 	color: var(--muted);
 }
+
+.timeline a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

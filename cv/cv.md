@@ -90,7 +90,7 @@ White-label auction platform that gives Nordic auction houses an online presence
 ## Education &amp; training
 
 <ul class="timeline">
-<li><span class="when">2026</span><span>Organisation, Team, Ledarskap, Stockholm School of Economics</span></li>
+<li><span class="when">2026</span><span>Organisation, Teams and Leadership, Stockholm School of Economics · <a href="https://true.hhs.se/exed2-henrik-oscarsson-392941-1688/">verify diploma</a></span></li>
 <li><span class="when">2024</span><span>Designing and Building AI Products and Services, MIT xPro</span></li>
 <li><span class="when">2012</span><span>Graphic Design &amp; Communication, Berghs School of Communication</span></li>
 <li><span class="when">2009</span><span>Certified Scrum Master, London</span></li>
