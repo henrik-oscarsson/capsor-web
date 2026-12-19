@@ -13,7 +13,7 @@ import re
 import sys
 from pathlib import Path
 
-REQUIRED_VARS = ["orange", "black", "white", "warm", "muted", "muted-dark"]
+REQUIRED_VARS = ["orange", "navy", "navy-deep", "white", "cool", "muted"]
 
 
 def fail(message):
@@ -85,27 +85,23 @@ def main():
 
     root_vars = load_root_vars(css)
     ORANGE = root_vars["orange"]
-    BLACK = root_vars["black"]
+    NAVY = root_vars["navy"]
+    NAVY_DEEP = root_vars["navy-deep"]
     WHITE = root_vars["white"]
-    WARM = root_vars["warm"]
+    COOL = root_vars["cool"]
     MUTED = root_vars["muted"]
-    MUTED_DARK = root_vars["muted-dark"]
     FOOTER = load_footer_color(css)
 
     # (description, foreground, background, minimum ratio)
     PAIRS = [
-        ("body text on white", BLACK, WHITE, 4.5),
+        ("body text on white", NAVY, WHITE, 4.5),
         ("muted text on white", MUTED, WHITE, 4.5),
-        ("text on orange (hero, CTA)", BLACK, ORANGE, 4.5),
-        ("hero accent: black on white highlight", BLACK, WHITE, 4.5),
-        ("statement block: black on orange", BLACK, ORANGE, 3.0),
-        ("white text on black band", WHITE, BLACK, 4.5),
-        ("muted-dark text on black band", MUTED_DARK, BLACK, 4.5),
-        ("orange label/numbers on black", ORANGE, BLACK, 4.5),
-        ("text on warm", BLACK, WARM, 4.5),
-        ("muted text on warm", MUTED, WARM, 4.5),
-        ("footer text on black", FOOTER, BLACK, 4.5),
-        ("button text: white on black", WHITE, BLACK, 4.5),
+        ("text on navy (hero, CTA, dark button)", WHITE, NAVY, 4.5),
+        ("orange label on navy", ORANGE, NAVY, 4.5),
+        ("light button text: navy on white", NAVY, WHITE, 4.5),
+        ("text on cool band", NAVY, COOL, 4.5),
+        ("muted text on cool band", MUTED, COOL, 4.5),
+        ("footer text on deep navy", FOOTER, NAVY_DEEP, 4.5),
     ]
 
     failed = False

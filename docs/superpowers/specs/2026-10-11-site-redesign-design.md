@@ -37,6 +37,8 @@ The site stays a static site served by GitHub Pages from `master` with no build 
 
 ### Colours
 
+> Superseded 2026-12-19 by [the navy palette](2026-12-19-navy-palette-design.md), including the colours and accent treatments named in the rest of this document.
+
 Defined as CSS custom properties in `styles.css`. These are the only colours used.
 
 | Token | Value | Use |

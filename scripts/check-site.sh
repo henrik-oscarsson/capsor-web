@@ -9,7 +9,7 @@ H=index.html; C=styles.css
 need $H '<link rel="stylesheet" href="styles.css">'
 need $H 'src="assets/logo.svg"'
 need $H 'src="assets/henrik.jpg"'
-need $H 'Engineering teams that ship in <span class="hl-white">days, not weeks.</span>'
+need $H 'Engineering teams that ship in <span class="hl">days, not weeks.</span>'
 need $H 'Fewer rituals.<br>More flow.<br><span class="block">Faster teams.</span>'
 need $H '3 → 1'; need $H '1–2 days'; need $H '&lt; 6 months'
 need $H 'One standup, one topic.'; need $H 'Under half a day? Just do it.'
