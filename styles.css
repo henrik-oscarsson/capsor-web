@@ -70,6 +70,27 @@ a {
     border: 0;
 }
 
+.skip-link {
+    position: absolute;
+    top: -10rem;
+    left: 1rem;
+    z-index: 200;
+    padding: 0.6rem 1rem;
+    background: var(--white);
+    color: var(--navy);
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
+
+main:focus {
+    outline: none;
+}
+
+/* Lists use list-style-type: "" rather than none, because Safari stops
+   announcing a list to VoiceOver when its style is none. */
+
 /* Layout */
 .wrap {
     max-width: var(--max-width);
@@ -86,6 +107,8 @@ a {
 .label {
     font-family: var(--font-mono);
     font-size: 0.75rem;
+    font-weight: 400;
+    line-height: 1.7;
     letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--muted);
@@ -171,7 +194,7 @@ h2 {
     display: flex;
     align-items: center;
     gap: 2rem;
-    list-style: none;
+    list-style-type: "";
 }
 
 .nav-links a {
@@ -278,7 +301,7 @@ h2 {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 2.5rem;
-    list-style: none;
+    list-style-type: "";
 }
 
 .results li {
@@ -322,7 +345,7 @@ h2 {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 2.5rem 3rem;
-    list-style: none;
+    list-style-type: "";
     margin-top: 2.5rem;
 }
 
@@ -387,7 +410,7 @@ h2 {
 }
 
 .domains {
-    list-style: none;
+    list-style-type: "";
 }
 
 .domains li {
@@ -418,7 +441,7 @@ h2 {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 1.25rem;
-    list-style: none;
+    list-style-type: "";
     margin-top: 2rem;
 }
 
